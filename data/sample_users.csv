@@ -1,0 +1,11 @@
+user_id,session_count,last_active_days,avg_session_time,purchase_frequency,support_tickets,churn_label
+user_00001,2,41,4.3,0.2,5,1
+user_00002,4,35,6.1,0.4,4,1
+user_00003,18,2,14.8,4.2,0,0
+user_00004,13,5,11.6,3.1,1,0
+user_00005,1,53,3.2,0.0,7,1
+user_00006,7,18,9.2,1.0,2,1
+user_00007,16,6,15.5,3.8,1,0
+user_00008,10,12,12.1,2.0,2,0
+user_00009,3,29,5.0,0.3,4,1
+user_00010,21,1,18.2,5.2,0,0

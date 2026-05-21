@@ -1,0 +1,13 @@
+{
+  "metrics": {
+    "accuracy": 0.8625,
+    "roc_auc": 0.9335534700498204
+  },
+  "feature_importance": {
+    "last_active_days": 0.5897172093391418,
+    "session_count": 0.12010455131530762,
+    "support_tickets": 0.11015887558460236,
+    "purchase_frequency": 0.09869332611560822,
+    "avg_session_time": 0.08132602274417877
+  }
+}
